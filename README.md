@@ -54,7 +54,9 @@ The clearest unresolved case is DSLD ID 337727. Its CSV/API quantities and
 serving information do not map cleanly onto the values printed in the label's
 daily-serving table. I left the original record unchanged, documented the
 conflict, and reported it to NIH/ODS for clarification on 19 September 2026
-rather than treating it as a confirmed database error.
+rather than treating it as a confirmed database error. NIH/ODS acknowledged
+the report in October 2026 and it is under review; as of 2 December 2026 the
+live record still shows the original values.
 
 The [case study](docs/creatine-case-study.md) goes through the comparisons and
 examples in more detail. The [results tables](data/creatine-review/amount-screens.csv)
