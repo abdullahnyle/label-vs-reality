@@ -41,8 +41,8 @@ basis.
 Because there is not enough evidence to justify a correction, the original
 database values remain unchanged in the analysis and no corrected daily amount
 is claimed. I reported the record to NIH/ODS for clarification on
-19 September 2026. It remains unresolved unless the source is clarified or
-updated.
+19 September 2026. NIH/ODS acknowledged the report in October 2026 and it is
+under review. It remains unresolved unless the source is clarified or updated.
 
 ID 306204 also remains unresolved because the reviewed source does not provide
 enough information to map the scoop quantity reliably.
